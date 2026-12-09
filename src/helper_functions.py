@@ -112,3 +112,4 @@ def feature_creation(df):
     dfx["baby_age_days"] = (dfx.index.normalize() - birth_date.normalize()).days
     
     return dfx
+

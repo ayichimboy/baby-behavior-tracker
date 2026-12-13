@@ -21,3 +21,14 @@ dependencies = [
     "timeshap>=1.0.5",
     "xgboost>=3.2.0",
 ]
+
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+py-modules = ["helper_functions"] # filename without .py
+# after setting this up, use uv sync enable the function in the .venv environment
+# repo_root = Path.cwd()
+# %pip install -e "{repo_root}"

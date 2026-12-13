@@ -1,3 +1,5 @@
+import datetime
+
 import pandas as pd
 import numpy as np
 import matplotlib.pyplot as plt
@@ -12,13 +14,13 @@ from pathlib import Path
 from sklearn.metrics import mean_absolute_error, r2_score, mean_squared_error
 
 
-def clean_column_names(df):
+def clean_column_names(df: pd.DataFrame) -> pd.DataFrame:
     df = df.copy()
     df.columns = df.columns.str.strip().str.replace(" ", "_").str.lower()
     return df
 
 
-def validate_data(df):
+def validate_data(df: pd.DataFrame) -> pd.DataFrame:
     """Validate columns and add error checking"""
     selected_columns = [
         "timestamp",
@@ -33,11 +35,12 @@ def validate_data(df):
     if len(set(selected_columns)) != len(selected_columns):
         raise ValueError("Duplicated Columns in the selected_column list")
     new_df = df[selected_columns]
-
     return new_df
 
 
-def filter_formula(df, start_datetime=None, end_datetime=None):
+def filter_formula(
+    df: pd.DataFrame, start_datetime: None | str = None, end_datetime: str | None = None
+) -> pd.DataFrame:
     """Return formula and expressed-milk volumes within an optional date range."""
     mask = (
         df["event_type"].eq("feeding")
@@ -58,16 +61,23 @@ def filter_formula(df, start_datetime=None, end_datetime=None):
     )
 
 
-def _day_features(df):
+def _day_features(df: pd.DataFrame) -> pd.DataFrame:
+    """Get Day Features"""
     dfx = df.copy()
     dfx["hour"] = dfx.index.hour
     dfx["month"] = dfx.index.month
     dfx["day"] = dfx.index.day
     dfx["period"] = np.where((dfx["hour"] >= 19) | (dfx["hour"] < 6), "night", "day")
+
+    is_am = dfx["hour"].lt(12)
+    dfx["day_"] = (is_am).astype(int)
+    dfx["night"] = (~is_am).astype(int)
+
     return dfx
 
 
-def _hour_features(df):
+def _hour_features(df: pd.DataFrame) -> pd.DataFrame:
+    """Calculate Hour features"""
     dfx = df.copy()
     hour = dfx.index.hour + dfx.index.minute / 60
     angle = 2 * np.pi * hour / 24
@@ -77,7 +87,9 @@ def _hour_features(df):
     return dfx
 
 
-def _baby_age_feature(df: pd.DataFrame, birth_date=pd.Timestamp("2022-02-09")):
+def _baby_age_feature(
+    df: pd.DataFrame, birth_date: datetime = pd.Timestamp("2022-02-09")
+):
     dfx = df.copy()
     dfx["baby_age_days"] = (dfx.index.normalize() - birth_date.normalize()).days
     return dfx

@@ -1,0 +1,345 @@
+species,site,trunk_length_cm,trunk_circumference_cm,shoulder_height_cm,body_mass_kg,sex
+African savanna elephant,Site A,177.5,102.9,302,4313,MALE
+African savanna elephant,Site A,158.1,84.7,261,3468,FEMALE
+African savanna elephant,Site A,181.1,101.4,283,3798,FEMALE
+African savanna elephant,Site A,,,,,
+African savanna elephant,Site A,157.5,96.4,290,4295,FEMALE
+African savanna elephant,Site A,182.2,104.9,302,4037,MALE
+African savanna elephant,Site A,157.2,80.5,280,3859,FEMALE
+African savanna elephant,Site A,194.6,101.2,315,4415,MALE
+African savanna elephant,Site A,170.3,100.3,295,4282,
+African savanna elephant,Site A,183.5,105.4,286,4081,
+African savanna elephant,Site A,175.0,95.5,306,3797,
+African savanna elephant,Site A,172.3,103.4,281,4013,
+African savanna elephant,Site A,178.7,94.0,290,4596,FEMALE
+African savanna elephant,Site A,168.6,97.7,277,4117,MALE
+African savanna elephant,Site A,208.7,112.3,297,4433,MALE
+African savanna elephant,Site A,170.0,86.5,270,3835,FEMALE
+African savanna elephant,Site A,158.4,78.3,261,3540,FEMALE
+African savanna elephant,Site A,196.0,106.9,304,4563,MALE
+African savanna elephant,Site A,185.7,103.8,281,4476,FEMALE
+African savanna elephant,Site A,196.0,106.6,320,4421,MALE
+African savanna elephant,Site B,182.2,101.3,286,4373,FEMALE
+African savanna elephant,Site B,200.8,117.8,288,5016,MALE
+African savanna elephant,Site B,166.7,94.4,286,4516,FEMALE
+African savanna elephant,Site B,167.3,107.8,280,3968,MALE
+African savanna elephant,Site B,168.9,106.7,285,4643,MALE
+African savanna elephant,Site B,190.4,97.4,293,3585,FEMALE
+African savanna elephant,Site B,182.7,116.0,278,4600,MALE
+African savanna elephant,Site B,187.9,104.0,287,3965,FEMALE
+African savanna elephant,Site B,158.8,86.7,286,3364,FEMALE
+African savanna elephant,Site B,167.5,103.7,303,4697,MALE
+African savanna elephant,Site C,179.4,96.2,300,4494,FEMALE
+African savanna elephant,Site C,177.7,115.4,303,4720,MALE
+African savanna elephant,Site C,184.4,105.0,315,4371,FEMALE
+African savanna elephant,Site C,179.1,113.2,294,4427,MALE
+African savanna elephant,Site C,172.5,90.5,296,4343,FEMALE
+African savanna elephant,Site C,184.0,105.2,280,4329,MALE
+African savanna elephant,Site C,164.0,106.6,294,4143,MALE
+African savanna elephant,Site C,176.8,94.5,289,4328,FEMALE
+African savanna elephant,Site C,165.3,91.2,294,3220,FEMALE
+African savanna elephant,Site C,183.3,108.0,323,4607,MALE
+African savanna elephant,Site C,182.1,111.2,299,4442,FEMALE
+African savanna elephant,Site C,178.2,106.3,276,4911,MALE
+African savanna elephant,Site C,183.5,87.4,281,4648,FEMALE
+African savanna elephant,Site C,158.2,95.5,292,4290,MALE
+African savanna elephant,Site C,175.9,91.9,289,4625,FEMALE
+African savanna elephant,Site C,164.9,107.1,316,5069,MALE
+African savanna elephant,Site C,188.4,99.2,294,4579,MALE
+African savanna elephant,Site C,184.1,99.6,282,4114,
+African savanna elephant,Site C,164.1,72.4,263,3658,FEMALE
+African savanna elephant,Site C,194.2,120.6,309,4683,MALE
+African savanna elephant,Site B,177.0,98.4,277,4530,FEMALE
+African savanna elephant,Site B,186.4,106.5,294,4959,MALE
+African savanna elephant,Site B,166.3,101.6,300,4579,FEMALE
+African savanna elephant,Site B,146.5,83.2,281,3941,MALE
+African savanna elephant,Site B,162.7,88.9,263,4100,FEMALE
+African savanna elephant,Site B,193.6,112.3,299,4844,MALE
+African savanna elephant,Site B,159.7,91.0,272,3325,FEMALE
+African savanna elephant,Site B,184.3,102.9,291,4533,MALE
+African savanna elephant,Site B,182.5,102.1,293,4432,FEMALE
+African savanna elephant,Site B,168.5,97.5,301,4229,MALE
+African savanna elephant,Site B,169.2,106.3,280,4313,FEMALE
+African savanna elephant,Site B,176.4,121.0,307,4047,MALE
+African savanna elephant,Site B,168.1,98.7,290,4181,FEMALE
+African savanna elephant,Site B,151.6,97.8,287,4225,MALE
+African savanna elephant,Site B,162.3,111.6,280,4880,FEMALE
+African savanna elephant,Site B,171.2,120.1,306,3997,MALE
+African savanna elephant,Site B,162.7,98.0,278,4345,FEMALE
+African savanna elephant,Site B,171.6,108.8,272,3996,MALE
+African savanna elephant,Site A,162.3,101.2,283,3737,FEMALE
+African savanna elephant,Site A,203.4,113.9,310,4749,MALE
+African savanna elephant,Site A,176.5,106.0,291,4451,FEMALE
+African savanna elephant,Site A,187.2,102.6,303,4522,MALE
+African savanna elephant,Site A,157.9,88.2,271,3627,FEMALE
+African savanna elephant,Site A,187.4,120.7,329,4669,MALE
+African savanna elephant,Site A,150.5,85.7,248,3360,FEMALE
+African savanna elephant,Site A,178.3,100.9,292,4927,MALE
+African savanna elephant,Site A,157.8,91.9,287,3688,FEMALE
+African savanna elephant,Site A,191.9,112.7,316,4404,MALE
+African savanna elephant,Site A,169.2,99.4,304,4471,FEMALE
+African savanna elephant,Site A,168.6,108.5,290,4160,MALE
+African savanna elephant,Site A,164.5,76.7,276,3749,FEMALE
+African savanna elephant,Site A,185.9,105.4,284,4039,MALE
+African savanna elephant,Site A,158.2,97.3,281,4146,FEMALE
+African savanna elephant,Site A,182.7,113.8,301,4378,MALE
+African savanna elephant,Site C,164.4,91.9,281,3342,FEMALE
+African savanna elephant,Site C,180.1,104.1,297,3970,MALE
+African savanna elephant,Site C,194.0,117.4,328,4570,MALE
+African savanna elephant,Site C,167.3,108.8,262,4020,FEMALE
+African savanna elephant,Site C,142.2,81.7,266,4195,MALE
+African savanna elephant,Site C,157.8,82.1,276,3361,FEMALE
+African savanna elephant,Site C,168.8,97.9,295,4330,FEMALE
+African savanna elephant,Site C,193.8,104.6,307,4695,MALE
+African savanna elephant,Site C,177.5,98.9,296,4005,FEMALE
+African savanna elephant,Site C,181.1,114.4,294,4260,MALE
+African savanna elephant,Site C,165.5,85.1,271,3105,FEMALE
+African savanna elephant,Site C,176.0,105.3,319,4385,MALE
+African savanna elephant,Site C,167.6,88.0,292,4259,FEMALE
+African savanna elephant,Site C,149.3,98.5,262,3673,MALE
+African savanna elephant,Site C,175.5,94.7,282,3756,FEMALE
+African savanna elephant,Site C,186.5,114.6,306,4824,MALE
+African savanna elephant,Site B,164.4,87.4,286,4210,FEMALE
+African savanna elephant,Site B,189.9,111.9,308,4543,MALE
+African savanna elephant,Site B,177.9,97.2,272,3982,FEMALE
+African savanna elephant,Site B,164.4,96.2,288,3834,MALE
+African savanna elephant,Site B,175.4,93.8,276,3959,FEMALE
+African savanna elephant,Site B,175.2,95.0,287,3979,MALE
+African savanna elephant,Site B,187.0,97.1,288,4105,FEMALE
+African savanna elephant,Site B,173.5,103.2,278,3757,MALE
+African savanna elephant,Site B,153.3,103.2,293,4110,FEMALE
+African savanna elephant,Site B,202.0,111.0,311,4731,MALE
+African savanna elephant,Site B,150.1,102.1,284,3948,FEMALE
+African savanna elephant,Site B,192.0,111.9,286,3820,MALE
+African savanna elephant,Site B,164.3,83.9,270,3909,FEMALE
+African savanna elephant,Site B,187.7,106.6,267,3563,MALE
+African savanna elephant,Site B,154.8,91.9,251,3763,FEMALE
+African savanna elephant,Site B,184.7,113.4,301,5117,MALE
+African savanna elephant,Site A,185.0,95.6,273,3976,FEMALE
+African savanna elephant,Site A,162.8,103.7,289,4273,MALE
+African savanna elephant,Site A,165.6,100.6,301,3751,FEMALE
+African savanna elephant,Site A,192.8,109.5,340,4976,MALE
+African savanna elephant,Site A,187.3,91.8,296,4209,FEMALE
+African savanna elephant,Site A,151.4,97.3,288,4066,MALE
+African savanna elephant,Site A,156.9,86.7,271,3555,FEMALE
+African savanna elephant,Site A,178.5,97.1,292,4136,MALE
+African savanna elephant,Site A,172.5,96.7,284,3495,FEMALE
+African savanna elephant,Site A,180.0,106.8,276,4311,MALE
+African savanna elephant,Site A,176.0,102.0,297,4351,FEMALE
+African savanna elephant,Site A,187.0,109.6,296,4560,MALE
+African savanna elephant,Site A,176.1,101.7,288,4500,FEMALE
+African savanna elephant,Site A,182.3,92.9,276,4173,MALE
+African savanna elephant,Site A,171.6,103.7,277,4061,FEMALE
+African savanna elephant,Site A,185.4,103.6,292,4151,MALE
+African savanna elephant,Site C,157.5,94.3,271,3693,FEMALE
+African savanna elephant,Site C,170.8,91.6,271,3924,MALE
+African savanna elephant,Site C,158.7,90.4,259,3077,FEMALE
+African savanna elephant,Site C,171.0,82.0,288,4259,MALE
+African savanna elephant,Site C,159.9,94.9,280,4085,FEMALE
+African savanna elephant,Site C,173.8,101.4,298,4785,MALE
+African savanna elephant,Site C,154.3,87.5,255,3891,FEMALE
+African savanna elephant,Site C,156.6,82.6,270,4104,MALE
+African savanna elephant,Site C,138.9,88.9,262,3605,FEMALE
+African savanna elephant,Site C,186.7,99.9,303,4748,MALE
+African savanna elephant,Site C,148.2,99.7,269,3624,FEMALE
+African savanna elephant,Site C,190.9,106.5,293,4566,MALE
+African savanna elephant,Site C,199.6,112.9,292,5523,FEMALE
+African savanna elephant,Site C,166.6,92.5,299,4119,MALE
+African savanna elephant,Site C,171.0,99.9,277,3637,MALE
+African savanna elephant,Site C,157.0,91.3,266,3865,FEMALE
+African savanna elephant,Site C,142.1,84.6,283,3467,FEMALE
+African savanna elephant,Site C,205.3,110.3,314,5188,MALE
+African savanna elephant,Site C,181.2,81.5,273,3904,FEMALE
+African savanna elephant,Site C,169.6,102.0,299,4575,MALE
+African forest elephant,Site C,115.0,75.1,203,1552,FEMALE
+African forest elephant,Site C,121.2,83.5,238,2806,MALE
+African forest elephant,Site C,132.0,85.0,231,2276,MALE
+African forest elephant,Site C,149.4,72.8,203,2065,FEMALE
+African forest elephant,Site C,136.2,85.3,221,2673,MALE
+African forest elephant,Site C,151.9,85.0,221,2592,FEMALE
+African forest elephant,Site C,131.8,90.9,207,2337,FEMALE
+African forest elephant,Site C,136.2,102.2,227,3086,MALE
+African forest elephant,Site C,135.3,51.3,188,1884,FEMALE
+African forest elephant,Site C,132.9,82.2,215,2472,MALE
+African forest elephant,Site C,123.7,73.5,215,1649,FEMALE
+African forest elephant,Site C,139.3,79.6,222,2070,MALE
+African forest elephant,Site C,122.5,70.0,198,2487,FEMALE
+African forest elephant,Site C,151.8,84.6,208,2245,MALE
+African forest elephant,Site C,127.3,71.3,216,2274,FEMALE
+African forest elephant,Site C,129.6,74.2,189,2368,MALE
+African forest elephant,Site C,147.6,70.7,202,2602,MALE
+African forest elephant,Site C,108.7,69.2,189,1167,FEMALE
+African forest elephant,Site C,128.2,84.6,218,2898,FEMALE
+African forest elephant,Site C,127.3,66.3,220,2248,MALE
+African forest elephant,Site C,127.1,73.7,198,2744,FEMALE
+African forest elephant,Site C,143.2,93.1,240,2964,MALE
+African forest elephant,Site C,107.6,66.2,195,1808,FEMALE
+African forest elephant,Site C,134.2,93.0,222,2461,MALE
+African forest elephant,Site C,136.0,87.0,210,2379,FEMALE
+African forest elephant,Site C,140.0,84.7,209,2560,MALE
+African forest elephant,Site C,114.7,70.4,221,1944,FEMALE
+African forest elephant,Site C,142.1,89.7,225,2712,MALE
+African forest elephant,Site C,135.2,89.6,217,2293,FEMALE
+African forest elephant,Site C,145.9,80.5,254,3066,MALE
+African forest elephant,Site C,110.5,58.7,203,1216,FEMALE
+African forest elephant,Site C,127.5,72.7,213,2019,MALE
+African forest elephant,Site C,103.7,57.8,183,1625,FEMALE
+African forest elephant,Site C,123.4,82.8,218,2237,MALE
+African forest elephant,Site C,153.5,82.5,226,1768,MALE
+African forest elephant,Site C,101.2,67.6,206,1705,FEMALE
+African forest elephant,Site C,122.7,81.6,200,2177,FEMALE
+African forest elephant,Site C,150.4,85.2,250,2589,MALE
+African forest elephant,Site C,97.1,84.1,201,1644,FEMALE
+African forest elephant,Site C,165.1,92.2,227,3081,MALE
+African forest elephant,Site C,124.5,87.2,198,2507,MALE
+African forest elephant,Site C,152.9,79.5,194,2015,FEMALE
+African forest elephant,Site C,145.6,90.8,208,2498,MALE
+African forest elephant,Site C,152.2,93.2,216,2659,FEMALE
+African forest elephant,Site C,155.0,89.7,237,2420,FEMALE
+African forest elephant,Site C,139.0,72.5,210,1961,MALE
+African forest elephant,Site C,127.5,65.0,206,2017,FEMALE
+African forest elephant,Site C,133.4,88.6,244,2386,MALE
+African forest elephant,Site C,160.9,72.3,232,2790,MALE
+African forest elephant,Site C,137.0,82.4,225,2101,FEMALE
+African forest elephant,Site C,109.9,68.8,200,1888,FEMALE
+African forest elephant,Site C,144.4,85.6,234,2510,MALE
+African forest elephant,Site C,136.8,79.8,205,2460,FEMALE
+African forest elephant,Site C,175.9,94.0,249,3205,MALE
+African forest elephant,Site C,134.7,73.6,208,2518,FEMALE
+African forest elephant,Site C,143.6,90.7,230,2685,MALE
+African forest elephant,Site C,115.8,73.9,197,2112,FEMALE
+African forest elephant,Site C,140.6,81.8,216,2164,MALE
+African forest elephant,Site C,125.4,78.3,230,2778,MALE
+African forest elephant,Site C,117.8,74.9,204,1787,FEMALE
+African forest elephant,Site C,142.2,93.9,237,2848,MALE
+African forest elephant,Site C,122.8,69.8,198,2900,FEMALE
+African forest elephant,Site C,117.2,65.5,195,1594,FEMALE
+African forest elephant,Site C,115.6,62.7,205,1802,MALE
+African forest elephant,Site C,124.8,66.3,211,1767,FEMALE
+African forest elephant,Site C,130.2,89.5,225,2734,MALE
+African forest elephant,Site C,142.6,87.0,226,3001,MALE
+African forest elephant,Site C,141.3,71.7,209,2207,FEMALE
+Asian elephant,Site B,150.9,79.7,259,2953,FEMALE
+Asian elephant,Site B,139.6,66.5,237,2740,MALE
+Asian elephant,Site B,140.1,81.1,237,3213,FEMALE
+Asian elephant,Site B,160.4,112.6,264,3689,MALE
+Asian elephant,Site B,152.1,109.6,271,3954,MALE
+Asian elephant,Site B,163.9,80.7,247,3130,FEMALE
+Asian elephant,Site B,138.1,85.5,248,3171,FEMALE
+Asian elephant,Site B,149.0,93.2,254,3168,MALE
+Asian elephant,Site B,141.4,81.8,254,2750,FEMALE
+Asian elephant,Site B,173.6,94.5,282,3919,MALE
+Asian elephant,Site B,166.6,89.4,251,3118,FEMALE
+Asian elephant,Site B,145.7,92.7,256,3079,MALE
+Asian elephant,Site B,145.7,79.5,231,2759,FEMALE
+Asian elephant,Site B,148.6,100.8,272,3438,MALE
+Asian elephant,Site B,154.9,88.0,260,3485,FEMALE
+Asian elephant,Site B,166.6,103.1,264,3254,MALE
+Asian elephant,Site B,140.5,105.4,268,3361,FEMALE
+Asian elephant,Site B,179.4,90.2,255,3377,MALE
+Asian elephant,Site B,136.2,87.0,248,2744,FEMALE
+Asian elephant,Site B,161.2,97.2,288,3963,MALE
+Asian elephant,Site B,158.9,91.8,265,3471,MALE
+Asian elephant,Site B,148.2,95.9,261,3455,FEMALE
+Asian elephant,Site B,164.0,98.2,254,3247,FEMALE
+Asian elephant,Site B,148.9,80.9,250,3067,MALE
+Asian elephant,Site B,126.9,77.0,229,2646,FEMALE
+Asian elephant,Site B,152.2,77.9,232,3326,MALE
+Asian elephant,Site B,138.3,74.3,229,2760,
+Asian elephant,Site B,167.8,97.3,259,3571,MALE
+Asian elephant,Site B,162.1,91.2,272,3823,FEMALE
+Asian elephant,Site B,184.8,107.0,282,3446,MALE
+Asian elephant,Site B,151.5,78.2,248,3377,MALE
+Asian elephant,Site B,148.2,74.0,237,3076,FEMALE
+Asian elephant,Site B,153.2,100.6,265,2876,FEMALE
+Asian elephant,Site B,166.5,104.3,281,4193,MALE
+Asian elephant,Site B,143.4,84.4,245,2622,FEMALE
+Asian elephant,Site B,162.9,110.5,281,3476,MALE
+Asian elephant,Site B,153.8,87.4,247,3098,FEMALE
+Asian elephant,Site B,166.1,80.1,244,3343,MALE
+Asian elephant,Site B,160.7,101.5,253,2952,FEMALE
+Asian elephant,Site B,176.6,99.3,263,4086,MALE
+Asian elephant,Site B,139.7,96.3,242,3090,FEMALE
+Asian elephant,Site B,145.6,84.0,248,3338,MALE
+Asian elephant,Site B,157.3,96.8,249,3142,FEMALE
+Asian elephant,Site B,183.1,106.0,286,3934,MALE
+Asian elephant,Site B,152.6,109.0,280,3857,MALE
+Asian elephant,Site B,139.8,87.2,252,2489,FEMALE
+Asian elephant,Site B,144.7,82.1,256,3016,FEMALE
+Asian elephant,Site B,148.2,94.6,259,3030,MALE
+Asian elephant,Site B,139.5,85.3,230,2887,FEMALE
+Asian elephant,Site B,181.8,85.1,249,3300,MALE
+Asian elephant,Site B,149.1,94.7,236,2789,FEMALE
+Asian elephant,Site B,157.1,103.5,270,3122,MALE
+Asian elephant,Site B,173.3,100.1,260,3532,FEMALE
+Asian elephant,Site B,159.4,89.6,235,3492,MALE
+Asian elephant,Site B,160.9,87.6,254,3369,FEMALE
+Asian elephant,Site B,167.7,121.4,269,3675,MALE
+Asian elephant,Site B,155.2,90.5,254,3708,FEMALE
+Asian elephant,Site B,174.2,90.8,283,4007,MALE
+Asian elephant,Site B,148.0,91.6,252,3159,FEMALE
+Asian elephant,Site B,150.5,81.6,261,3301,MALE
+Asian elephant,Site B,150.6,76.0,257,2882,FEMALE
+Asian elephant,Site B,173.8,92.0,280,3582,MALE
+Asian elephant,Site B,154.3,78.9,256,3054,FEMALE
+Asian elephant,Site B,168.1,100.2,282,3822,MALE
+Asian elephant,Site B,136.6,89.3,236,2443,FEMALE
+Asian elephant,Site B,149.1,86.0,274,3781,MALE
+Asian elephant,Site B,147.9,92.3,246,3394,
+Asian elephant,Site B,146.3,88.8,231,2872,MALE
+Asian elephant,Site B,170.7,81.6,262,2968,FEMALE
+Asian elephant,Site B,166.0,93.2,244,3142,MALE
+Asian elephant,Site B,155.8,107.0,263,2483,FEMALE
+Asian elephant,Site B,151.7,93.4,263,3256,MALE
+Asian elephant,Site B,165.9,94.3,248,3339,MALE
+Asian elephant,Site B,166.9,84.1,265,3090,FEMALE
+Asian elephant,Site B,156.4,78.4,263,2947,FEMALE
+Asian elephant,Site B,159.1,92.4,249,3163,MALE
+Asian elephant,Site B,138.8,91.4,247,2646,FEMALE
+Asian elephant,Site B,158.6,108.9,279,3970,MALE
+Asian elephant,Site B,147.1,96.9,257,3833,FEMALE
+Asian elephant,Site B,171.6,99.3,251,3755,MALE
+Asian elephant,Site B,117.2,87.1,249,2709,FEMALE
+Asian elephant,Site B,175.1,100.0,257,3611,MALE
+Asian elephant,Site B,132.3,72.7,214,2344,FEMALE
+Asian elephant,Site B,160.9,100.0,268,4111,MALE
+Asian elephant,Site B,153.4,86.7,238,2786,FEMALE
+Asian elephant,Site B,168.0,107.0,244,4051,MALE
+Asian elephant,Site B,166.0,80.9,244,3039,FEMALE
+Asian elephant,Site B,162.8,86.8,270,3433,MALE
+Asian elephant,Site B,145.5,88.9,258,2677,FEMALE
+Asian elephant,Site B,166.2,84.4,273,3180,MALE
+Asian elephant,Site B,139.8,92.8,258,3415,FEMALE
+Asian elephant,Site B,185.5,106.1,269,4267,MALE
+Asian elephant,Site B,133.0,84.9,240,3018,FEMALE
+Asian elephant,Site B,144.6,94.6,268,3422,MALE
+Asian elephant,Site B,158.0,85.8,270,3187,FEMALE
+Asian elephant,Site B,178.7,96.8,296,4637,MALE
+Asian elephant,Site B,153.5,88.0,246,2966,MALE
+Asian elephant,Site B,145.8,100.3,241,3674,FEMALE
+Asian elephant,Site B,149.6,96.5,281,3387,FEMALE
+Asian elephant,Site B,156.1,103.8,259,3457,MALE
+Asian elephant,Site B,151.0,84.6,242,2820,FEMALE
+Asian elephant,Site B,134.3,84.4,256,3153,MALE
+Asian elephant,Site B,131.3,75.6,227,2461,FEMALE
+Asian elephant,Site B,153.5,100.9,268,4342,MALE
+Asian elephant,Site B,141.7,79.0,230,2784,
+Asian elephant,Site B,152.1,100.5,272,3887,MALE
+Asian elephant,Site B,158.0,82.4,223,2968,FEMALE
+Asian elephant,Site B,152.0,102.6,261,3739,MALE
+Asian elephant,Site B,155.3,91.7,253,2745,FEMALE
+Asian elephant,Site B,169.5,116.0,281,3988,MALE
+Asian elephant,Site B,137.9,83.6,229,2496,FEMALE
+Asian elephant,Site B,159.8,97.3,276,3376,MALE
+Asian elephant,Site B,152.8,90.1,260,2727,FEMALE
+Asian elephant,Site B,155.7,90.4,248,3421,MALE
+Asian elephant,Site B,141.2,74.6,212,2271,FEMALE
+Asian elephant,Site B,162.0,99.1,271,3716,MALE
+Asian elephant,Site B,140.1,78.0,269,2682,
+Asian elephant,Site B,167.5,92.7,264,3149,MALE
+Asian elephant,Site B,155.4,99.3,278,3442,FEMALE
+Asian elephant,Site B,,,,,
+Asian elephant,Site B,133.0,77.3,251,3131,FEMALE
+Asian elephant,Site B,183.1,106.2,286,4732,MALE
+Asian elephant,Site B,132.3,74.3,250,2292,FEMALE
+Asian elephant,Site B,184.0,101.9,283,3472,MALE
